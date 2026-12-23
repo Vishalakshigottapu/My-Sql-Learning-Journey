@@ -1,6 +1,4 @@
-# MySQL Learning Repository
-
-## About This Repository
+# MySQL Learning 
 
 This repository contains my MySQL learning journey, including SQL queries, database concepts, hands-on practice, and practical exercises.
 
